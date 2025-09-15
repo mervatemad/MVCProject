@@ -10,9 +10,9 @@
 
 <div class="card" style="width: 18rem;">
     <div class="card-body">
-        <h5 class="card-title">@Model.CategoryId</h5>
-        <h5 class="card-title">@Model.CategoryName</h5>
-        <h5 class="card-title">@Model.CategoryDescription</h5>
+        @* <h5 class="card-title">ID @Model.CategoryId</h5> *@
+        <h5 class="card-title">Name: @Model.CategoryName</h5>
+        <h5 class="card-title">Description: @Model.CategoryDescription</h5>
         <a asp-controller="Category" asp-action="Index" class="btn btn-primary mt-3">Back</a>
 
     </div>

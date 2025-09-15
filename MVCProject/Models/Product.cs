@@ -11,9 +11,11 @@ namespace MVCProject.Models
 
         [Required]
         [MaxLength(20)]
+        [DisplayName("Product Title")]
         public string ProductTitle { get; set; }
 
         [MaxLength(200)]
+        [DisplayName(" Description")]
         public string ProductDescription { get; set; }
 
         [Range(0.01, double.MaxValue, ErrorMessage = "Price must be greater than 0.")]
