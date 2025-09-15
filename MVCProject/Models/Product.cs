@@ -6,7 +6,7 @@ namespace MVCProject.Models
 {
     public class Product
     {
-        [Key]
+        [Key] 
         public int ProductId { get; set; }
 
         [Required]
