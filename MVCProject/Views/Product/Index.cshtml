@@ -1,0 +1,36 @@
+﻿@model IEnumerable<Product>
+
+<div class="d-flex justify-content-center">
+    <h1 class="text-center">  Product </h1>
+</div>
+<a asp-action="Create" class="btn btn-success">Add Product</a>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th> ID</th>
+            <th> Title</th>
+            <th>Price</th>
+            <th>Quantity</th>
+            <th>Category</th>
+            <th>Action</th>
+        </tr>
+        <tbody>
+        @foreach(var item in Model)
+        {
+            <tr>
+                <td> @item.ProductId</td>
+                <td> @item.ProductTitle</td>
+                <td> @item.Price</td>
+                <td> @item.Quantity</td>
+                <td> @item.Categories.CategoryName</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@item.ProductId">Details</a>
+                    <a asp-action="Edit" asp-route-id="@item.ProductId">Edit</a>
+                    <a asp-action="Delete" asp-route-id="@item.ProductId">Delete</a>
+                </td>
+            </tr>
+        }
+    </thead>
+        </tbody>
+</table>

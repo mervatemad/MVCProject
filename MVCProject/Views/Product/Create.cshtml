@@ -1,0 +1,50 @@
+﻿@model Product
+
+<div class="d-flex justify-content-center">
+    <h1 class="text-center">Add  Product </h1>
+</div>
+
+
+<form asp-action="Create" method="post">
+    @* <div class="form-group">
+        <label asp-for="ProductId" ></label>
+        <input asp-for="ProductId" class="form-control" />
+        <span asp-validation-for="ProductId" class="text-danger"></span>
+    </div> *@
+
+    <div class="form-group">
+        <label asp-for="ProductTitle"></label>
+        <input asp-for="ProductTitle" class="form-control" />
+        <span asp-validation-for="ProductTitle" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Price"></label>
+        <input asp-for="Price" class="form-control" />
+        <span asp-validation-for="Price" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Quantity"></label>
+        <input asp-for="Quantity" class="form-control" />
+        <span asp-validation-for="Quantity" class="text-danger"></span>
+    </div>
+
+    <div class="form-group">
+        <label asp-for="CategoryId" class="form-label">Category</label>
+        <select asp-for="CategoryId" asp-items="ViewBag.Categories" class="form-control">
+            <option value="">-- Select Category --</option>
+        </select>
+        <span asp-validation-for="CategoryId" class="text-danger"></span>
+    </div>
+
+
+    <div class="form-group">
+        <label asp-for="ProductDescription"></label>
+        <input asp-for="ProductDescription" class="form-control" />
+        <span asp-validation-for="ProductDescription" class="text-danger"></span>
+    </div>
+    
+    <button type="submit" class="btn btn-success mt-3" > Add </button>
+
+</form>

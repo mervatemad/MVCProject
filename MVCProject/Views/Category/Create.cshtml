@@ -1,0 +1,34 @@
+﻿@model Category
+
+<div class="d-flex justify-content-center">
+    <h1 class="text-center">Add  Category </h1>
+</div>
+
+
+<form asp-action="Create" method="post">
+    @* <div class="form-group">
+        <label asp-for="CategoryId"></label>
+        <input asp-for="CategoryId" class="form-control" />
+        <span asp-validation-for="CategoryId" class="text-danger"></span>
+    </div> *@
+
+    <div class="form-group">
+        <label asp-for="CategoryName"></label>
+        <input asp-for="CategoryName" class="form-control mt-3" />
+        <span asp-validation-for="CategoryName" class="text-danger"></span>
+    </div>
+
+    <br />
+   
+    
+
+
+    <div class="form-group">
+        <label asp-for="CategoryDescription"></label>
+        <input asp-for="CategoryDescription" class="form-control mt-3" />
+        <span asp-validation-for="CategoryDescription" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success m-3"> Add </button>
+
+</form>

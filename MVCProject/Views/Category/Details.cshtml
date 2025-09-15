@@ -1,0 +1,19 @@
+﻿@model Category
+
+<div class="d-flex justify-content-center">
+    <h1 class="text-center">  Category Details </h1>
+</div>
+
+<br />
+<hr />
+<br />
+
+<div class="card" style="width: 18rem;">
+    <div class="card-body">
+        <h5 class="card-title">@Model.CategoryId</h5>
+        <h5 class="card-title">@Model.CategoryName</h5>
+        <h5 class="card-title">@Model.CategoryDescription</h5>
+        <a asp-controller="Category" asp-action="Index" class="btn btn-primary mt-3">Back</a>
+
+    </div>
+</div>

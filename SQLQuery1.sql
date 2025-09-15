@@ -1,0 +1,2 @@
+DBCC CHECKIDENT ('Products', RESEED, 4);
+DBCC CHECKIDENT ('Categories', RESEED, 4);
